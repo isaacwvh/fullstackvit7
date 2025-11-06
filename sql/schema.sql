@@ -1,0 +1,12 @@
+CREATE DATABASE IF NOT EXISTS company_db;
+
+USE company_db;
+
+DROP TABLE IF EXISTS employees;
+
+CREATE TABLE employees (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  name VARCHAR(255) NOT NULL,
+  position VARCHAR(255) NOT NULL,
+  salary DECIMAL(10,2) NOT NULL
+);
